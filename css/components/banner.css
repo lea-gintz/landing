@@ -1,0 +1,38 @@
+.banner {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../../images/banner-charge.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 45px 0; 
+    color: white;
+}
+
+.banner-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.banner h1 {
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.banner p {
+    font-size: 20px;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+    .banner {
+        padding: 50px 50px; 
+    }
+    .banner h1 {
+        font-size: 32px;
+    }
+    .banner p {
+        font-size: 18px;
+    }
+}

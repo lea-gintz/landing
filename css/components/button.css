@@ -1,0 +1,17 @@
+.btn-red {
+    background-color: #ED0000;
+    color: white !important;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+    border: 2px solid #ED0000;
+    text-decoration: none;
+}
+
+.btn-red:hover {
+    background-color: white !important;
+    color: #ED0000 !important;
+    text-decoration: none;
+}
